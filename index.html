@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إحبكها | الدعم والخصوصية</title>
+    <style>
+        :root {
+            --bg-color: #1a1a2e;
+            --card-bg: #16213e;
+            --accent-color: #e94560;
+            --text-color: #ffffff;
+            --secondary-text: #adb5bd;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 700px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            text-shadow: 3px 3px 0px #533483;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        p, li {
+            line-height: 1.6;
+            color: var(--secondary-text);
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s;
+            margin-top: 15px;
+        }
+
+        .contact-btn:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--secondary-text);
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">إحبكها</div>
+        <p>لعبة الأسئلة والجمعات الحماسية</p>
+    </header>
+
+    <section class="card" id="support">
+        <h2>الدعم الفني (Support)</h2>
+        <p>هل واجهت مشكلة في اللعبة؟ أو لديك اقتراح لأسئلة جديدة؟ نحن هنا للمساعدة!</p>
+        <p>يمكنك التواصل معنا مباشرة عبر البريد الإلكتروني أو عبر منصات التواصل الاجتماعي:</p>
+        <a href="mailto:lujainalaydie1@gmail.com" class="contact-btn">أرسل بريد إلكتروني</a>
+        <a href="https://linkedin.com/in/lujain-alaydie" class="contact-btn" style="background: #0077b5; margin-right: 10px;">LinkedIn</a>
+    </section>
+
+    <section class="card" id="privacy">
+        <h2>سياسة الخصوصية (Privacy Policy)</h2>
+        <p>خصوصيتك تهمنا. تطبيق <strong>"إحبكها"</strong> مصمم ليكون آمناً بالكامل:</p>
+        <ul>
+            <li><strong>لا نجمع بيانات:</strong> التطبيق لا يطلب تسجيل دخول أو بريد إلكتروني.</li>
+            <li><strong>تخزين محلي:</strong> جميع أسماء اللاعبين تُحفظ فقط على جهازك (Local Storage).</li>
+            <li><strong>لا تتبع:</strong> لا نقوم بتتبع موقعك أو استخدام أي أدوات تحليلية خارجية.</li>
+            <li><strong>حذف البيانات:</strong> تُحذف جميع البيانات تلقائياً عند مسح التطبيق من جهازك.</li>
+        </ul>
+    </section>
+
+    <footer>
+        &copy; 2026 Lujain Alaydie. جميع الحقوق محفوظة.
+    </footer>
+</div>
+
+</body>
+</html>
